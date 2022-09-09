@@ -75,7 +75,7 @@ When it comes to color properties, you need to assign them an integer representi
 
 ## Mob stat renderer config
 - File name: `betterstats_mobStatRenderer.json`
-- File format: `JSON`
+- File format: `JSON` `JsonObject`
 
 When rendering mob statistics, the mod tries it's best to position and scale the mob models correctly so as to make them fit the GUI box properly. However, not every mob model behaves the same, and as such, some modded mobs may appear positioned inappropriately, despite the mod's efforts to make it positioned and scaled appropriately.
 
@@ -116,4 +116,19 @@ This property offsets a given entity's GUI position relative to the mod's chosen
 Example: `"MobStatGuiPosOffset": [0,-20]`
 
 ## Mob and item Wiki sites config
-*Under construction...*
+- File name: `betterstats_wikiLinks.json`
+- File format: `JSON` `JsonObject`
+
+When middle-mouse-clicking a mob or an item stat, the mod will attempt to open it's Wiki article in the default browser. For modded mobs and entities, you have to manually define what Wiki website the mod should use, so the mod knows what site to open. That is what this config is for. Below is an example configuration:
+```json
+{
+    "minecraft": { "WikiHandler": "https://minecraft.fandom.com/wiki/" },
+    "examplemod":
+    {
+        "MobWikiHandler": "https://example.com/wiki/mobs/",
+        "ItemWikiHandler": "https://example.com/wiki/items/"
+    }
+}
+```
+The way this feature works is, when you middle-mouse-click let's say... a statistic for a `minecraft:pig`, the mod will use the identifier namespace (aka `minecraft`) to try and obtain the Wiki handler URL for the given mob or item (in this case, mob), and it will then append the identifier path (in this case `pig`) to the Wiki handler URL, and it will then open the URL in the default browser.<br/>
+In this case, the final URL would be: `https://minecraft.fandom.com/wiki/pig`
