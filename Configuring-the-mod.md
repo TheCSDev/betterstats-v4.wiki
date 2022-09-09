@@ -74,7 +74,46 @@ COLOR_CATEGORY_NAME_HIGHLIGHTED=-256
 When it comes to color properties, you need to assign them an integer representing the RGBA color you wish to use. As for obtaining integer numbers for given RGBA values, I have created a Java code snippet on the online compiler site that you can use right now to obtain the integer for any color you wish to use. You can see it by [clicking here](http://tpcg.io/_YRQJVE).
 
 ## Mob stat renderer config
-*Under construction...*
+- File name: `betterstats_mobStatRenderer.json`
+- File format: `JSON`
+
+When rendering mob statistics, the mod tries it's best to position and scale the mob models correctly so as to make them fit the GUI box properly. However, not every mob model behaves the same, and as such, some modded mobs may appear positioned inappropriately, despite the mod's efforts to make it positioned and scaled appropriately.
+
+If you are someone who uses this mod, or a mod-pack creator/developer, you can use this config file to tell the mod how it should render certain entities. I have already tweaked some Vanilla entities to make them positioned appropriately. You can always override those tweaks using the config file.
+
+To get started, create the `betterstats_mobStatRenderer.json` file in the `config` directory, make sure it's contents are at least `{}` to avoid errors, and make sure you use the appropriate JSON syntax. Below is an example configuration:
+```json
+{
+    "minecraft:axolotl": { "MobStatGuiPosOffset": [10,-10] },
+    "minecraft:ghast": { "MobStatGuiPosOffset": [0,-25] },
+    "minecraft:spider": {  "MobStatGuiSize": 95 },
+    "minecraft:cave_spider": {  "MobStatGuiSize": 80 },
+    "minecraft:squid": {  "MobStatGuiPosOffset": [0,-25] },
+    "minecraft:glow_squid": { "MobStatGuiPosOffset": [0,-25] },
+
+    "minecraft:phantom": { "MobStatGuiSize": 60, "MobStatGuiPosOffset": [0,-20] },
+    "minecraft:turtle": { "MobStatGuiSize": 70, "MobStatGuiPosOffset": [0,0] },
+
+    "minecraft:ender_dragon": { "MobStatGuiSize": 300, "MobStatGuiPosOffset": [0,-20] },
+
+    "minecraft:slime": { "MobStatGuiSize": 400 },
+    "minecraft:magma_cube": { "MobStatGuiSize": 400 },
+    "minecraft:pufferfish": { "MobStatGuiSize": 150 }
+}
+```
+Each JSON entry is an `Identifier` for a given entity, for example `"minecraft:pig": { ... }`. Each entry can have certain properties defining how the entity in question will be rendered on a GUI mob statistic.
+
+### MobStatGuiSize
+- Type: `Integer`
+
+Before rendering mobs, the mod attempts to calculate which size it should use when rendering a given mob. This integer is a percentage value that multiplies the mod's chosen size number by `MobStatGuiSize / 100`. So for example, if the mod chose to render a mob using the size of `30`, and the value of this property was let's say `200`, then the final rendering size would be `30 * (200 / 100) = 60`, aka `60`.<br/>
+Example: `"MobStatGuiSize": 100`
+
+### MobStatGuiPosOffset
+- Type: `Integer array with the length of 2`
+
+This property offsets a given entity's GUI position relative to the mod's chosen position at which to render a mob at. The mod attempts to render a mob near the center of it's GUI statistic box. The X and Y values are also percentages, and those percentages are relative to the size of the GUI box. In v1.1, the size of the box is `50`, so a value of let's say `X = 100` would offset the entity by `50` in the X axis, because `50 * (100 / 100) = 50`, and so the final value would be `50 (chosen by the mod) + 50 (custom offset) = 100`. It is not recommended to use values `> 100 or < -100`.<br/>
+Example: `"MobStatGuiPosOffset": [0,-20]`
 
 ## Mob and item Wiki sites config
 *Under construction...*
