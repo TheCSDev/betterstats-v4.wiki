@@ -1,4 +1,4 @@
-This page contains information on how to configure the latest version of the mod. All config files for this mod can be either found or created in the `config` directory where Minecraft is installed.
+This page contains information on how to configure the latest version of the mod. All config files for this mod can either be found or created in the `config` directory where Minecraft is installed.
 
 ## Main config (also known as Options)
 - File name: `betterstats.properties`
