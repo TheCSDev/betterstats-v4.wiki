@@ -4,5 +4,3 @@ Here you will find some additional information about the mod you might need, suc
 ### Mod downloads:
 - [CurseForge](https://www.curseforge.com/minecraft/mc-mods/better-stats)
 - [Modrinth](https://modrinth.com/mod/better-stats)
-
-The wiki is currently under construction.
