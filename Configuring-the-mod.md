@@ -7,7 +7,7 @@ This page contains information on how to configure the latest version of the mod
 To get started, create the `betterstats.properties` config file in the `config` directory, if there isn't one already. And from there, define whichever properties and values you wish to configure. This config can also be modified in-game by using the Options tab. Below is the list of all properties you can use, and their default values:
 ```properties
 # To access the options tab, hold down the ctrl key while cycling tabs. Disabling this
-config property will disable the options tab as well, making it inaccessible.
+# config property will disable the options tab as well, making it inaccessible.
 BS_OPTIONS_GUI=true
 
 # This property keeps track of whether or not the user has seen the better statistic screen
@@ -25,7 +25,7 @@ SEEN_BSS=false
 BSS_BTN_IMG=false
 
 # When enabled, you will be able to shift+[click/enter] an item stat to /give yourself that item.
-# Requires permission level 2 or OP regardless of whether this property is enabled or not.
+# Requires permission level 2 or OP, aka permission to use /give.
 ALLOW_CHEATS=false
 
 # Some modded entities might not support the way this mod handles and renders them, resulting in
