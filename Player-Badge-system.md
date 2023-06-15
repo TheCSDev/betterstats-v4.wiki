@@ -32,7 +32,7 @@ Badges shown for people who have certain statistics.
 **Type:** `client-side`  
 **GUI Icon `v2.9(.1)`:** A gray question mark. There is an easter egg where the badge icon would change to something else depending on the current day of the year.  
   
-This badge indicates the player has no badges assigned to them. The reason I initially added it was to fill in the empty space that would appear is absolutely zero badges were to be displayed on the statistics screen. Later, I figured it has more uses, such as letting people know of the "Player badge system"'s existence.
+This badge indicates the player has no badges assigned to them. The reason I initially added it was to fill in the empty space that would appear if absolutely zero badges were to be displayed on the statistics screen. Later, I figured it has more uses, such as letting people know of the "Player badge system"'s existence.
 
 ### ⬛ Dedication
 **ID:** `dedication`  
