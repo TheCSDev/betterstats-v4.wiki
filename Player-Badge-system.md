@@ -22,7 +22,7 @@ Once disabled, the feature will be treated as if it doesn't exist at all.
 However, `tcdcommons` **will** make sure that players who have been granted badges keep those badges by saving/loading them whenever needed. This is to prevent data loss.
 
 # Better Statistics Screen's badges
-As mentioned earlier, as of `v2.9(.1)`, all badges `betterstats` adds are client-side. In `v2.9(.1)`, three of them are client-side, and nother three are `http-client-side`. These badges are intended to reward players for their progress.  
+As mentioned earlier, as of `v2.9(.1)`, all badges `betterstats` adds are client-side. In `v2.9(.1)`, three of them are client-side, and another three are `http-client-side`. These badges are intended to reward players for their progress.  
 
 ## Stat-based badges
 Badges shown for people who have certain statistics.  
