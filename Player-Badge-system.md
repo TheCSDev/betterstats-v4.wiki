@@ -56,7 +56,8 @@ This badge rewards those who have played on a world or server for at least 24 da
 This badge acknowledges players who "Have held the symbol of ultimate triumph - the Dragon Egg." (`v2.9(.1)` badge description).
 
 ## This repository's badges
-Badges that are intended to encourage contributions to this repository. They are intended to be obtainable by pretty much anyone who contributes in one way or another. If you qualify for one of those badges, either I will notify you, or you can let me know as well.  
+Badges that are intended to encourage contributions to this repository. They are intended to be obtainable by pretty much anyone who contributes in one way or another.  
+If you qualify for one of those badges, either I will notify you, or you can let me know as well. Also you qualify even if you made a contribution prior to this feature being released.  
   
 <ins>**Important:**</ins> Because I do not have the resources to privately host these on my own servers or stuff like that, I decided to host them on this GitHub repository instead (plus it feels safer here). Because of that, all information about people that were granted repository badges is fully public for anyone to see. Even if you choose to ask me to remove your badges, anyone can still view the Git commit history. As a privacy measure, I do `SHA256` people's `UUID`s to make it harder to tell who a set of badges truly belong to, but that's just "security through obscurity". If you are comfortable with everyone being able to see what badges were assigned to your Minecraft account, then you may be granted those badges.
 
