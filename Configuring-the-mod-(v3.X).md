@@ -34,7 +34,8 @@ The following is the default mod configiration. You may feel free to copy and pa
 
     "__comment2": "v3.8+",
     "client-guiMobsFollowCursor": true,
-    "server-enableSAS": true
+    "server-enableSAS": true,
+    "server-registerCommands": true
 }
 ```
 
