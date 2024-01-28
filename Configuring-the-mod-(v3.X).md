@@ -26,6 +26,7 @@ First of all, to edit the config file, you need to know a few things:
 
 ### The config itself
 The following is the default mod configiration. You may feel free to copy and paste it into your config file. If you do so, then remove the `__comment`s tho.
+- **Note** that `server`-sided configs also apply to "internal servers", aka single-player. So those config properties affect both dedicated servers and single-player servers.
 ```json
 {
     "__comment1": "< v3.8",
@@ -57,3 +58,12 @@ Same as `guiMobsFollowCursor`, just renamed in `v3.8`.
 - Side: server
 
 When set to `true`, the "stat announcement system" will be enabled, meaning the server will broadcast messages when "special" things take place, like for example a player mining a diamond ore for their first time, or a player crafting their first pickaxe. This feature intends to promote engagement while acknowledging players doing "special" things.
+
+#### server-registerCommands
+- Type: Boolean (aka `true` or `false`)
+- Available in versions: v3.8+
+- Side: server
+
+When set to `true`, the `/stats` and `/statistics` commands will be registered.  
+This config feature was added because of "Fabric API" forcing clients to install this mod when the commands are registered on the server.  
+If this is undesired behavior, either disable the registration of commands, or install [ISIWIW](https://modrinth.com/mod/GscHM8C5).
