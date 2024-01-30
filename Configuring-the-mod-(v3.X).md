@@ -29,13 +29,61 @@ The following is the default mod configiration. You may feel free to copy and pa
 - **Note** that `server`-sided configs also apply to "internal servers", aka single-player. So those config properties affect both dedicated servers and single-player servers.
 ```json
 {
-    "__comment1": "< v3.8",
-    "guiMobsFollowCursor": true,
+	"__comment1": "< v3.8",
+	"guiMobsFollowCursor": true,
 
-    "__comment2": "v3.8+",
-    "client-guiMobsFollowCursor": true,
-    "server-enableSAS": true,
-    "server-registerCommands": true
+	"__comment2": "v3.8+",
+	"client-guiMobsFollowCursor": true,
+	"server-registerCommands": true,
+	"server-enableSAS": true,
+	"server-sasConfig":
+	{
+		"__comment1": "An array of blocks that'll be announced when mined for a player's first time",
+		"firstMinedBlocks":
+		[
+			"minecraft:diamond_ore",
+			"minecraft:deepslate_diamond_ore",
+			"minecraft:ancient_debris",
+			"minecraft:deepslate_coal_ore",
+			"minecraft:dragon_egg",
+			"minecraft:sculk_sensor",
+			"minecraft:reinforced_deepslate"
+		],
+		
+		"__comment2": "An array of items that'll be announced when crafted for a player's first time",
+		"firstCraftedItems":
+		[
+			"minecraft:wooden_pickaxe",
+			"minecraft:diamond_pickaxe",
+			"minecraft:beacon",
+			"minecraft:netherite_block",
+			"minecraft:ender_eye"
+		],
+		
+		"__comment3": "When 'true', the SAS will announce players dying for their first time",
+		"announceFirstDeaths": true,
+		
+		"__comment4": "An array of entity types that'll be announced when killed by a player for that player's first time",
+		"firstKilledEntities":
+		[
+			"minecraft:zombie",
+			"minecraft:blaze",
+			"minecraft:enderman",
+			"minecraft:ender_dragon",
+			"minecraft:warden",
+			"minecraft:wither",
+			"minecraft:player"
+		],
+		
+		"__comment5": "An array of entity types that'll be announced when they kill a player for that player's first time",
+		"firstKilledByEntities":
+		[
+			"minecraft:ender_dragon",
+			"minecraft:warden",
+			"minecraft:wither",
+			"minecraft:player"
+		]
+	}
 }
 ```
 
@@ -53,13 +101,6 @@ When set to `true`, the GUI mobs shown in mob stat menus will follow the mouse c
 
 Same as `guiMobsFollowCursor`, just renamed in `v3.8`.
 
-#### server-enableSAS
-- Type: Boolean (aka `true` or `false`)
-- Available in versions: v3.8+
-- Side: server
-
-When set to `true`, the "stat announcement system" will be enabled, meaning the server will broadcast messages when "special" things take place, like for example a player mining a diamond ore for their first time, or a player crafting their first pickaxe. This feature intends to promote engagement while acknowledging players doing "special" things.
-
 #### server-registerCommands
 - Type: Boolean (aka `true` or `false`)
 - Available in versions: v3.8+
@@ -68,3 +109,17 @@ When set to `true`, the "stat announcement system" will be enabled, meaning the 
 When set to `true`, the `/stats` and `/statistics` commands will be registered.  
 This config feature was added because of "Fabric API" forcing clients to install this mod when the commands are registered on the server.  
 If this is undesired behavior, either disable the registration of commands, or install [ISIWIW](https://modrinth.com/mod/GscHM8C5).
+
+#### server-enableSAS
+- Type: Boolean (aka `true` or `false`)
+- Available in versions: v3.8+
+- Side: server
+
+When set to `true`, the "stat announcement system" will be enabled, meaning the server will broadcast messages when "special" things take place, like for example a player mining a diamond ore for their first time, or a player crafting their first pickaxe. This feature intends to promote engagement while acknowledging players doing "special" things.
+
+#### server-sasConfig
+- Type: JsonObject
+- Available in versions: v3.8+
+- Side: server
+
+A JsonObject (aka the `{}` thingy) that contains configuration properties for the "stat announcement system". Please refer to the default mod properties for more info on them.
