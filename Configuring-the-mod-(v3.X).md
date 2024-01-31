@@ -34,6 +34,7 @@ The following is the default mod configiration. You may feel free to copy and pa
 
 	"__comment2": "v3.8+",
 	"client-guiMobsFollowCursor": true,
+	"client-trustAllServersBssNet": true,
 	"server-registerCommands": true,
 	"server-enableSAS": true,
 	"server-sasConfig":
@@ -100,6 +101,16 @@ When set to `true`, the GUI mobs shown in mob stat menus will follow the mouse c
 - Side: client
 
 Same as `guiMobsFollowCursor`, just renamed in `v3.8`.
+
+#### client-trustAllServersBssNet
+- Type: Boolean (aka `true` or `false`)
+- Available in versions: v3.8+
+- Side: client
+
+For privacy reasons. prior to `v3.8`, the user had to manually turn on the "betterstats network protocol" each time they join a server. This network protocol would then enable some extra features that are only available when the mod is installed on the server as well.  
+Given how Fabric and its API mod works, a Fabric server technically already always knows when you have this mod installed (because of the Fabric registry system), rendering this "betterstats network protocol" toggle pointless on Fabric servers.  
+As such, as of `v3.8`, by default all servers are "trusted", and the client will automatically let the servers know it has `betterstats` installed, that is, when the client detects `betterstats` on the server as well.  
+If you do not feel comfortable with this `v3.8` feature, or you plan on joining non-Fabric/Forge servers you don't trust, you may set this config property's value to `false`, which will revert this behavior back to what it was prior to `v3.8`.
 
 #### server-registerCommands
 - Type: Boolean (aka `true` or `false`)
