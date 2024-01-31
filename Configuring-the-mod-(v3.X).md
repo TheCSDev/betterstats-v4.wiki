@@ -117,9 +117,7 @@ If you do not feel comfortable with this `v3.8` feature, or you plan on joining 
 - Available in versions: v3.8+
 - Side: server
 
-When set to `true`, the `/stats` and `/statistics` commands will be registered.  
-This config feature was added because of "Fabric API" forcing clients to install this mod when the commands are registered on the server.  
-If this is undesired behavior, either disable the registration of commands, or install [ISIWIW](https://modrinth.com/mod/GscHM8C5).
+When set to `true`; the `/stats`, `/statistics`, and `/badges` commands will be registered.
 
 #### server-enableSAS
 - Type: Boolean (aka `true` or `false`)
