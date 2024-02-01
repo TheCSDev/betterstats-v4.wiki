@@ -61,10 +61,7 @@ The following is the default mod configiration. You may feel free to copy and pa
 			"minecraft:ender_eye"
 		],
 		
-		"__comment3": "When 'true', the SAS will announce players dying for their first time",
-		"announceFirstDeaths": true,
-		
-		"__comment4": "An array of entity types that'll be announced when killed by a player for that player's first time",
+		"__comment3": "An array of entity types that'll be announced when killed by a player for that player's first time",
 		"firstKilledEntities":
 		[
 			"minecraft:zombie",
@@ -76,14 +73,17 @@ The following is the default mod configiration. You may feel free to copy and pa
 			"minecraft:player"
 		],
 		
-		"__comment5": "An array of entity types that'll be announced when they kill a player for that player's first time",
+		"__comment4": "An array of entity types that'll be announced when they kill a player for that player's first time",
 		"firstKilledByEntities":
 		[
 			"minecraft:ender_dragon",
 			"minecraft:warden",
 			"minecraft:wither",
 			"minecraft:player"
-		]
+		],
+		
+		"__comment5": "An array of 'general stats' aka 'custom stats' that'll be announced when a player achieves them for their first time.",
+		"firstCustomStats": [ "minecraft:deaths" ]
 	}
 }
 ```
