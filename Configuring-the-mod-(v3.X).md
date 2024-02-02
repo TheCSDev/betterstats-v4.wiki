@@ -26,7 +26,7 @@ First of all, to edit the config file, you need to know a few things:
 
 ### The config itself
 The following is the default mod configiration. You may feel free to copy and paste it into your config file. If you do so, then remove the `__comment`s tho.
-- **Note** that `server`-sided configs also apply to "internal servers", aka single-player. So those config properties affect both dedicated servers and single-player servers.
+- **Note** that `server`-sided configs also apply to "integrated servers", aka single-player. So those config properties affect both dedicated servers and single-player servers.
 ```json
 {
 	"__comment1": "< v3.8",
