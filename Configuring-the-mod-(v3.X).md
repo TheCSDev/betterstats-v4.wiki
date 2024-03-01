@@ -85,6 +85,9 @@ The following is the default mod configiration. You may feel free to copy and pa
 		"__comment5": "An array of 'general stats' aka 'custom stats' that'll be announced when a player achieves them for their first time.",
 		"firstCustomStats": [ "minecraft:deaths" ]
 	}
+
+	"__comment3": "v3.9.1+",
+	"client-guiSmoothScroll": true,
 }
 ```
 
@@ -132,3 +135,10 @@ When set to `true`, the "stat announcement system" will be enabled, meaning the 
 - Side: server
 
 A JsonObject (aka the `{}` thingy) that contains configuration properties for the "stat announcement system". Please refer to the default mod properties for more info on them.
+
+#### client-guiSmoothScroll
+- Type: Boolean (aka `true` or `false`)
+- Available in versions: v3.9.1+
+- Side: client
+
+When enabled, using the mouse scroll-wheel on the statistics panel will cause the panel to scroll "smoothly". You may disable this on lower-end devices if you with to "squeeze" every bit of performance you can get. You may also disable this if for some reason the scroll-whell scrolling does not work for you (Note: I do not know if disabling this fixes that bug, nor do I know what causes that bug. I do think that it may be present on lower-end devices however).
