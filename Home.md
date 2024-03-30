@@ -2,8 +2,8 @@ Welcome to the mc-better-stats wiki!<br/>
 Here you will find some additional information about the mod you might need, such as configuring the mod.
 
 ### Mod downloads:
-- [CurseForge](https://www.curseforge.com/minecraft/mc-mods/better-stats)
-- [Modrinth](https://modrinth.com/mod/better-stats)
+- [CurseForge](https://www.curseforge.com/projects/667464)
+- [Modrinth](https://modrinth.com/mod/n6PXGAoM)
 
 ### API documentation
 For mod developers looking to use this mod's APIs, the following links;
