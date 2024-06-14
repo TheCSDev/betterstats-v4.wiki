@@ -88,6 +88,10 @@ The following is the default mod configiration. You may feel free to copy and pa
 
 	"__comment3": "v3.9.1+",
 	"client-guiSmoothScroll": true,
+
+	"__comment4": "v3.1++",
+	"common-forceFullVersion": false,
+	"client-allowStatsSharing": true
 }
 ```
 
@@ -142,3 +146,19 @@ A JsonObject (aka the `{}` thingy) that contains configuration properties for th
 - Side: client
 
 When enabled, using the mouse scroll-wheel on the statistics panel will cause the panel to scroll "smoothly". You may disable this on lower-end devices if you with to "squeeze" every bit of performance you can get. You may also disable this if for some reason the scroll-whell scrolling does not work for you (Note: I do not know if disabling this fixes that bug, nor do I know what causes that bug. I do think that it may be present on lower-end devices however).
+
+#### client-allowStatsSharing
+- Type: Boolean (aka `true` or `false`)
+- Available in versions: v3.11+
+- Side: client
+
+When enabled, other players using this mod can request your statistics from the server, and if the server also has this mod, it will send your statistics to the player that requested them. When you disable this, the betterstats server will refuse to send your statistics to someone else. Please note that anyone with programming knowledge could modify this mod on the server in a way that bypasses this, altho hopefully this doesn't happen.
+
+#### common-forceFullVersion
+- Type: Boolean (aka `true` or `false`)
+- Available in versions: v3.11+
+- Side: both (mainly client tho)
+
+Some versions that I distribute of this mod may not be considered "full versions". Such versions will by default prompt the user to download the "full version" of this mod from a specific source such as my personal website, if said user wishes to use certain "full version" features. Enabling this config setting entirely bypasses this, and forcefully enables all features, effectively allowing the user to use all features regardless of the "full version status".  
+  
+Personally, I recommend this config setting to mod-pack developers, in case mod-packs wish to use all features this mod has to offer.
