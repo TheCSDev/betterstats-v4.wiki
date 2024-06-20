@@ -5,9 +5,5 @@ Here you will find some additional information about the mod you might need, suc
 - [CurseForge](https://www.curseforge.com/projects/667464)
 - [Modrinth](https://modrinth.com/mod/n6PXGAoM)
 
-### API documentation
-For mod developers looking to use this mod's APIs, the following links;
-- [TCDCommons API JavaDoc](https://javadoc.thecsdev.com/mc-tcdcommons/) (`tcdcommons` is a dependency used by `betterstats`)
-- [Better Statistics Screen JavaDoc](https://javadoc.thecsdev.com/mc-better-stats/)
-
-I plan on eventually writing proper guides on working with the APIs. In the meantime, you may ask me anything if you have any questions or need any help.
+### Documentation
+The documentation for this mod can be found on [TheCSDev.Com](https://thecsdev.com/docs/betterstats/). Parts of this GitHub Wiki will remain here, but the latest up-to-date documentation is on the linked website.
